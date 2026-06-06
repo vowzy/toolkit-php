@@ -1,0 +1,25 @@
+{
+    "name": "toolkit/sdk",
+    "description": "Reference PHP client SDK for the self-hosted Toolkit auth & licensing platform.",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-sodium": "*",
+        "ext-openssl": "*",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "suggest": {
+        "paragonie/paseto": "Drop-in maintained PASETO v4.public verifier (^3.0); see Paseto.php for the swap."
+    },
+    "autoload": {
+        "psr-4": {
+            "Toolkit\\": "src/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}
